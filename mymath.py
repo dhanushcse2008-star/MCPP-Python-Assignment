@@ -1,4 +1,4 @@
-# Q3: User-defined Python module
+# Q3: User-defined Python module:
 # This module contains reusable mathematical functions.
 
 
