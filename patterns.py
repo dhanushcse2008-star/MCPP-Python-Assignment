@@ -1,4 +1,4 @@
-# Q2: Nested-Loop Program
+# Q2: Nested-Loop Program:
 # This program prints multiplication tables from 1 to 10 in a grid.
 
 print("MULTIPLICATION TABLES FROM 1 TO 10")
